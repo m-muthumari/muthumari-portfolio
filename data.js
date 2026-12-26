@@ -1,0 +1,14 @@
+// EDIT EVERYTHING HERE. Items in [brackets] are placeholders.
+export const contact={email:'[your-email@example.com]',phone:'[+91 XXXXX XXXXX]',whatsapp:'',linkedin:'',instagram:'',resume:'/resume.pdf',photo:''}
+// Progress values are sample self-ratings. Change them to match your real level.
+export const skills=[['Google Ads',80],['Meta Ads',85],['Search Engine Optimization',80],['Social Media Marketing',85],['Keyword Research',80],['Google Analytics 4',70],['Google Tag Manager',70],['Google Search Console',75],['WordPress Development',80],['Landing Page Optimization',70],['Conversion Tracking',70],['Campaign Optimization',75]]
+export const tools=['Google Ads','Meta Business Suite','Google Analytics 4','Google Tag Manager','Google Search Console','Ahrefs','SEMrush','Google Keyword Planner','WordPress','Yoast SEO','Microsoft Clarity','Canva']
+export const projects=[
+['TrendZ Wedding','WordPress Development & SEO','Built a WordPress website with service pages and galleries, optimised pages and images for search, added analytics and set up WhatsApp enquiries.','from-rose-500'],
+['UBOX Mini Theatre','Social Media Marketing & Meta Ads','Social promotions, creative ad campaigns and promotional content, with audience targeting and lead generation planning.','from-amber-500'],
+['Real Estate Campaigns','Meta Ads & Lead Generation','Lead campaigns using audience targeting and instant forms, followed by optimisation and lead quality analysis.','from-emerald-500'],
+['Taxi Booking Campaigns','Google Ads & Search Marketing','Search ads for outstation, one-way and drop taxi services: keyword research, match types, ad copy and optimisation.','from-sky-500'],
+['Unisas IT Biz','Digital Marketing Strategy','Marketing planning, business promotion ideas, ad creatives and lead generation campaign preparation.','from-fuchsia-500']
+].map(([name,category,text,color])=>({name,category,text,color,image:'',result:'[Add your real result here]',url:''}))
+export const services=[['Google Ads Management','Show up when people are already searching for you.'],['Meta Ads Management','Reach the right audience on Facebook and Instagram.'],['SEO Optimization','Help customers find you without paying for every click.'],['Social Media Marketing','Stay visible with content people want to see.'],['Keyword Research','Target the words your buyers actually type.'],['WordPress Website Development','A fast, clear website that turns visits into enquiries.'],['Lead Generation','Collect enquiries your team can follow up.'],['Conversion Tracking','Know which ads bring real action.']]
+export const timeline=[['Digital marketing experience','Day-to-day marketing work across search, social and websites.'],['Campaign management','Setting up, monitoring and improving Google and Meta campaigns.'],['Practical projects','Websites, promotions and lead campaigns for local businesses.'],['Continuous learning','Testing new tools, features and techniques to get better results.']]
